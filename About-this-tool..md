@@ -16,21 +16,21 @@ Setup configuration of tool by editing a file in a sequence below.:
 The name of attributes and the value to set it are below.:
 <table>
 <caption>Runner Tag</caption>
-<tr><th>attribute</th><th>Vaue to set</th></tr>
+<tr><th>attribute</th><th>Value to set</th></tr>
 <tr><td>name</td><td>Name of file to run test without extension.</td></tr>
 <tr><td>path</td><td>Path to folder to the tool set into a "name" attribute is contained.<br>
 The path should is ended by "\".</td></tr>
 </table>
 <table>
 <caption>Coverage Tag</caption>
-<tr><th>attribute</th><th>Vaue to set</th></tr>
+<tr><th>attribute</th><th>Value to set</th></tr>
 <tr><td>name</td><td>Name of file to get coverage without extension.</td></tr>
 <tr><td>path</td><td>Path to folder to the tool set into a "name" attribute is contained.<br>
 The path should is ended by "\".</td></tr>
 </table>
 <table>
 <caption>ReportGenerator Tag</caption>
-<tr><th>attribute</th><th>Vaue to set</th></tr>
+<tr><th>attribute</th><th>Value to set</th></tr>
 <tr><td>name</td><td>Name of file to generate report from the result of unit test and coverage without extension.</td></tr>
 <tr><td>path</td><td>Path to folder to the tool set into a "name" attribute is contained.<br>
 The path should is ended by "\".</td></tr>
